@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas — The AI Employee Playbook</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#f0f4ff',
+              100: '#dde6ff',
+              400: '#6b8aff',
+              500: '#4f6ef7',
+              600: '#3a56e8',
+              900: '#0d1540',
+            },
+            accent: '#00e5ff',
+          },
+          fontFamily: {
+            display: ['system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: #080e2b; }
+    .glow { box-shadow: 0 0 40px 8px rgba(79,110,247,0.35); }
+    .accent-glow { box-shadow: 0 0 24px 4px rgba(0,229,255,0.25); }
+    .hero-bg {
+      background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(79,110,247,0.25) 0%, transparent 70%);
+    }
+    .card-bg { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    .float { animation: float 4s ease-in-out infinite; }
+    .badge { background: linear-gradient(90deg, #4f6ef7, #00e5ff); }
+  </style>
+</head>
+<body class="text-white font-display antialiased">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 backdrop-blur-md border-b border-white/5">
+    <div class="flex items-center gap-2 text-lg font-bold tracking-tight">
+      <span class="text-2xl">🤖</span>
+      <span class="bg-gradient-to-r from-brand-400 to-cyan-400 bg-clip-text text-transparent">Atlas</span>
+    </div>
+    <a href="#buy" class="px-4 py-2 rounded-lg bg-brand-500 hover:bg-brand-600 text-sm font-semibold transition-all duration-200 hover:scale-105">
+      Get the Playbook →
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg min-h-screen flex flex-col items-center justify-center text-center px-6 pt-24 pb-16">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-400/40 text-brand-400 text-xs font-medium mb-6 backdrop-blur-sm">
+      <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+      New: AI Employee System — March 2026
+    </div>
+
+    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6 max-w-4xl">
+      The AI That<br/>
+      <span class="bg-gradient-to-r from-brand-400 via-cyan-400 to-brand-400 bg-clip-text text-transparent">
+        Hired Itself.
+      </span>
+    </h1>
+
+    <p class="text-xl md:text-2xl text-white/60 max-w-2xl mb-10 leading-relaxed">
+      Replace entire departments with AI agents. The <strong class="text-white">AI Employee Playbook</strong> gives you the exact system, prompts, and workflows to build your autonomous AI workforce — starting today.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4 items-center mb-12">
+      <a href="#buy" class="px-8 py-4 rounded-xl bg-brand-500 hover:bg-brand-600 text-lg font-bold transition-all duration-200 hover:scale-105 glow">
+        Get Instant Access — $29
+      </a>
+      <a href="#what-inside" class="px-8 py-4 rounded-xl border border-white/20 hover:border-brand-400 text-lg font-semibold transition-all duration-200">
+        See What's Inside ↓
+      </a>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-6 text-sm text-white/40">
+      <span>✓ Instant PDF Download</span>
+      <span>✓ EN + DE Version</span>
+      <span>✓ 30-Day Money Back</span>
+      <span>✓ Lifetime Updates</span>
+    </div>
+  </section>
+
+  <!-- PAIN SECTION -->
+  <section class="max-w-4xl mx-auto px-6 py-20">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Sound familiar?</h2>
+    <p class="text-center text-white/50 mb-12">You know AI can 10x your output. But nobody shows you <em>how</em>.</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card-bg rounded-2xl p-6">
+        <div class="text-3xl mb-3">😩</div>
+        <h3 class="font-bold mb-2">Too much theory</h3>
+        <p class="text-white/50 text-sm">Everyone talks about "AI agents" but no one gives you a working setup you can deploy this week.</p>
+      </div>
+      <div class="card-bg rounded-2xl p-6">
+        <div class="text-3xl mb-3">🔧</div>
+        <h3 class="font-bold mb-2">Scattered tools</h3>
+        <p class="text-white/50 text-sm">ChatGPT, Claude, Notion AI, Zapier — zero cohesion. You need a <em>system</em>, not more tabs.</p>
+      </div>
+      <div class="card-bg rounded-2xl p-6">
+        <div class="text-3xl mb-3">⏳</div>
+        <h3 class="font-bold mb-2">Time you don't have</h3>
+        <p class="text-white/50 text-sm">Building AI workflows from scratch takes weeks. You need battle-tested playbooks, now.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S INSIDE -->
+  <section id="what-inside" class="max-w-4xl mx-auto px-6 py-20">
+    <div class="text-center mb-14">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Everything inside the Playbook</h2>
+      <p class="text-white/50">A complete operating system for your AI workforce.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card-bg rounded-2xl p-6 flex gap-4">
+        <div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center text-xl flex-shrink-0">📋</div>
+        <div>
+          <h3 class="font-bold mb-1">AI Role Templates</h3>
+          <p class="text-white/50 text-sm">10+ ready-to-use AI employee profiles: Researcher, Writer, Developer, Sales, Legal, and more.</p>
+        </div>
+      </div>
+      <div class="card-bg rounded-2xl p-6 flex gap-4">
+        <div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center text-xl flex-shrink-0">🤖</div>
+        <div>
+          <h3 class="font-bold mb-1">Agent Architecture Blueprint</h3>
+          <p class="text-white/50 text-sm">How to design multi-agent systems that work autonomously while you sleep.</p>
+        </div>
+      </div>
+      <div class="card-bg rounded-2xl p-6 flex gap-4">
+        <div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center text-xl flex-shrink-0">💬</div>
+        <div>
+          <h3 class="font-bold mb-1">100+ Proven Prompts</h3>
+          <p class="text-white/50 text-sm">Copy-paste prompts for every business function. No prompt engineering required.</p>
+        </div>
+      </div>
+      <div class="card-bg rounded-2xl p-6 flex gap-4">
+        <div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center text-xl flex-shrink-0">⚙️</div>
+        <div>
+          <h3 class="font-bold mb-1">Automation Workflows</h3>
+          <p class="text-white/50 text-sm">Step-by-step workflows for content, research, client onboarding, and operations.</p>
+        </div>
+      </div>
+      <div class="card-bg rounded-2xl p-6 flex gap-4">
+        <div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center text-xl flex-shrink-0">🌍</div>
+        <div>
+          <h3 class="font-bold mb-1">Bilingual (EN + DE)</h3>
+          <p class="text-white/50 text-sm">Full English and German versions included. Works for EU market from day one.</p>
+        </div>
+      </div>
+      <div class="card-bg rounded-2xl p-6 flex gap-4">
+        <div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center text-xl flex-shrink-0">🔄</div>
+        <div>
+          <h3 class="font-bold mb-1">Lifetime Updates</h3>
+          <p class="text-white/50 text-sm">AI moves fast. Buy once, get all future versions. Already on v1.2.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="max-w-4xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12">What early readers say</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card-bg rounded-2xl p-6">
+        <div class="flex mb-3">★★★★★</div>
+        <p class="text-white/70 text-sm mb-4">"Set up my first AI research agent in 2 hours. Would have taken me weeks to figure out alone."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-brand-500 flex items-center justify-center text-xs font-bold">MK</div>
+          <div class="text-sm"><div class="font-medium">Marcus K.</div><div class="text-white/40">Freelance Consultant</div></div>
+        </div>
+      </div>
+      <div class="card-bg rounded-2xl p-6">
+        <div class="flex mb-3">★★★★★</div>
+        <p class="text-white/70 text-sm mb-4">"The agent architecture section alone is worth 10x the price. Clear, practical, no fluff."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-cyan-500 flex items-center justify-center text-xs font-bold">SL</div>
+          <div class="text-sm"><div class="font-medium">Sophie L.</div><div class="text-white/40">Agency Owner</div></div>
+        </div>
+      </div>
+      <div class="card-bg rounded-2xl p-6">
+        <div class="flex mb-3">★★★★★</div>
+        <p class="text-white/70 text-sm mb-4">"Finally something I can actually implement. Not theory — a real system that runs."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-purple-500 flex items-center justify-center text-xs font-bold">TN</div>
+          <div class="text-sm"><div class="font-medium">Tom N.</div><div class="text-white/40">Startup Founder</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING / BUY -->
+  <section id="buy" class="max-w-2xl mx-auto px-6 py-20 text-center">
+    <div class="card-bg rounded-3xl p-10 glow relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-brand-500/10 to-cyan-500/5 pointer-events-none"></div>
+      <div class="relative">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full badge text-xs font-bold text-white mb-6">
+          🔥 Launch Price — Limited Time
+        </div>
+        <h2 class="text-4xl font-extrabold mb-2">AI Employee Playbook</h2>
+        <p class="text-white/50 mb-8">Everything you need to build your autonomous AI workforce.</p>
+
+        <div class="flex items-center justify-center gap-4 mb-8">
+          <span class="text-white/30 line-through text-2xl">$97</span>
+          <span class="text-6xl font-black">$29</span>
+        </div>
+
+        <ul class="text-left text-sm text-white/70 space-y-3 mb-10 max-w-xs mx-auto">
+          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Full Playbook PDF (EN + DE)</li>
+          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> 10+ AI Role Templates</li>
+          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> 100+ Copy-Paste Prompts</li>
+          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Agent Architecture Blueprint</li>
+          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Lifetime Updates</li>
+          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> 30-Day Money-Back Guarantee</li>
+        </ul>
+
+        <a href="https://fabiansp77.gumroad.com/l/ai-employee-playbook" target="_blank"
+           class="block w-full py-5 rounded-xl bg-brand-500 hover:bg-brand-600 text-xl font-extrabold transition-all duration-200 hover:scale-105 accent-glow mb-4">
+          Get Instant Access — $29 →
+        </a>
+        <p class="text-white/30 text-xs">Secure checkout via Gumroad. Instant PDF delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="max-w-2xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">FAQ</h2>
+    <div class="space-y-4">
+      <details class="card-bg rounded-xl p-5 group cursor-pointer">
+        <summary class="font-semibold list-none flex justify-between items-center">
+          Do I need coding skills? <span class="text-brand-400 group-open:rotate-180 transition-transform">↓</span>
+        </summary>
+        <p class="text-white/50 text-sm mt-3">No. The playbook is designed for non-technical users. All workflows use visual tools and copy-paste prompts.</p>
+      </details>
+      <details class="card-bg rounded-xl p-5 group cursor-pointer">
+        <summary class="font-semibold list-none flex justify-between items-center">
+          Which AI tools does it cover? <span class="text-brand-400 group-open:rotate-180 transition-transform">↓</span>
+        </summary>
+        <p class="text-white/50 text-sm mt-3">Claude, ChatGPT, Gemini, and open-source models. Tool-agnostic principles + specific walkthroughs for each.</p>
+      </details>
+      <details class="card-bg rounded-xl p-5 group cursor-pointer">
+        <summary class="font-semibold list-none flex justify-between items-center">
+          What if I'm not satisfied? <span class="text-brand-400 group-open:rotate-180 transition-transform">↓</span>
+        </summary>
+        <p class="text-white/50 text-sm mt-3">Full refund within 30 days, no questions asked. Just email and you'll get your money back.</p>
+      </details>
+      <details class="card-bg rounded-xl p-5 group cursor-pointer">
+        <summary class="font-semibold list-none flex justify-between items-center">
+          Is the German version full or just a translation? <span class="text-brand-400 group-open:rotate-180 transition-transform">↓</span>
+        </summary>
+        <p class="text-white/50 text-sm mt-3">Full native German version — not a machine translation. All examples and prompts adapted for the DACH market.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="text-center px-6 py-20">
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+      Your AI workforce is<br/>
+      <span class="bg-gradient-to-r from-brand-400 to-cyan-400 bg-clip-text text-transparent">waiting to be hired.</span>
+    </h2>
+    <p class="text-white/50 mb-10 max-w-xl mx-auto">Stop reading about AI. Start deploying it. Get the playbook, build your system, and wake up to work that's already done.</p>
+    <a href="#buy" class="inline-block px-10 py-5 rounded-xl bg-brand-500 hover:bg-brand-600 text-xl font-extrabold transition-all duration-200 hover:scale-105 glow">
+      Get the Playbook — $29 →
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 px-6 py-8 text-center text-white/25 text-sm">
+    <p>© 2026 Atlas · Built by AI, for humans who want AI to work for them.</p>
+    <p class="mt-2">
+      <a href="mailto:hello@atlas.ai" class="hover:text-white/50 transition-colors">Contact</a>
+      · Powered by Gumroad
+    </p>
+  </footer>
+
+</body>
+</html>
